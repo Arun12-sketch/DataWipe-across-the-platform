@@ -1,0 +1,75 @@
+{
+
+  "bharatWipe": "भारतवाइप",
+
+  "welcomeBack": "वापसी पर स्वागत है!",
+  "emailPhone": "ईमेल / फोन",
+  "enterEmailOrPhone": "अपना ईमेल या फ़ोन नंबर दर्ज करें",
+
+  "password": "पासवर्ड",
+  "enterPassword": "अपना पासवर्ड दर्ज करें",
+
+  "forgotPassword": "पासवर्ड भूल गए?",
+  "login": "लॉग इन",
+
+  "dontHaveAccount": "क्या आपका खाता नहीं है?",
+  "signup": "साइन अप करें",
+
+  "createYourAccount": "अपना खाता बनाएं",
+
+  "fullName": "पूरा नाम",
+  "enterYourName": "अपना नाम दर्ज करें",
+
+  "email": "ईमेल",
+  "enterEmail": "ईमेल दर्ज करें",
+
+  "phoneNumber": "फ़ोन नंबर",
+  "enterPhoneNumber": "फ़ोन नंबर दर्ज करें",
+
+  "passwordLabel": "पासवर्ड",
+  "createPassword": "पासवर्ड बनाएं",
+  "confirmPassword": "पासवर्ड की पुष्टि करें",
+
+  "register": "पंजीकरण करें",
+
+  "verifyYourAccount": "अपने खाते को सत्यापित करें",
+  "enterOtpSentTo": "आपको भेजा गया 6 अंकों का OTP दर्ज करें",
+  "verifyOtp": "OTP सत्यापित करें",
+  "resendCode": "कोड पुनः भेजें",
+
+  "waitingForFingerprint": "फिंगरप्रिंट की प्रतीक्षा हो रही है",
+
+  "totalDevicesWiped": "कुल डिवाइस मिटाए गए",
+  "certificateGenerated": "प्रमाणपत्र उत्पन्न हुआ",
+  "verifiedCertificate": "सत्यापित प्रमाणपत्र",
+
+  "recentWipeStatus": "हाल की वाइप स्थिति",
+  "wipeSuccessful": "वाइप सफल रहा",
+
+  "deviceName": "डिवाइस का नाम",
+
+  "selectAlgorithm": "एल्गोरिदम चुनें",
+
+  "tapToSelectFolder": "फ़ोल्डर चुनने के लिए टैप करें (HDD/SSD/USB/Mobile)",
+
+  "selectDisk": "डिस्क चुनें",
+
+  "pendrive": "पेनड्राइव",
+  "memoryCard": "मेमोरी कार्ड",
+  "externalHDD": "बाहरी HDD",
+
+  "start": "शुरू करें",
+
+  "deviceNameOrSerial": "डिवाइस नाम / सीरियल नंबर",
+
+  "downloadCertificate": "प्रमाणपत्र डाउनलोड करें",
+  "uploadCertificate": "प्रमाणपत्र अपलोड करें",
+
+  "verifyingCertificate": "प्रमाणपत्र सत्यापित किया जा रहा है",
+  "waitingForCertificateUpload": "प्रमाणपत्र अपलोड होने की प्रतीक्षा",
+  "verified": "सत्यापित",
+
+  "certificateIntegrity": "प्रमाणपत्र अखंडता",
+  "databaseMatch": "डेटाबेस मिलान",
+  "blockchainMatch": "ब्लॉकचेन मिलान"
+}

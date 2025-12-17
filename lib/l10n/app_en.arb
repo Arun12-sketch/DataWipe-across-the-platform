@@ -1,0 +1,75 @@
+{
+
+  "bharatWipe": "BharatWipe",
+
+  "welcomeBack": "Welcome Back!",
+  "emailPhone": "Email / Phone",
+  "enterEmailOrPhone": "Enter your email or phone",
+
+  "password": "Password",
+  "enterPassword": "Enter your password",
+
+  "forgotPassword": "Forgot Password?",
+  "login": "Log In",
+
+  "dontHaveAccount": "Don't have an account?",
+  "signup": "Sign Up",
+
+  "createYourAccount": "Create Your Account",
+
+  "fullName": "Full Name",
+  "enterYourName": "Enter your name",
+
+  "email": "Email",
+  "enterEmail": "Enter email",
+
+  "phoneNumber": "Phone Number",
+  "enterPhoneNumber": "Enter phone number",
+
+  "passwordLabel": "Password",
+  "createPassword": "Create password",
+  "confirmPassword": "Confirm password",
+
+  "register": "Register",
+
+  "verifyYourAccount": "Verify Your Account",
+  "enterOtpSentTo": "Enter the 6-digit OTP sent to",
+  "verifyOtp": "Verify OTP",
+  "resendCode": "Resend code",
+
+  "waitingForFingerprint": "Waiting for fingerprint",
+
+  "totalDevicesWiped": "Total devices wiped",
+  "certificateGenerated": "Certificate generated",
+  "verifiedCertificate": "Verified certificate",
+
+  "recentWipeStatus": "Recent Wipe Status",
+  "wipeSuccessful": "Wipe Successful",
+
+  "deviceName": "Device name",
+
+  "selectAlgorithm": "Select algorithm",
+
+  "tapToSelectFolder": "Tap to select a folder (HDD/SSD/USB/Mobile)",
+
+  "selectDisk": "Select Disk",
+
+  "pendrive": "Pendrive",
+  "memoryCard": "Memory card",
+  "externalHDD": "External HDD",
+
+  "start": "Start",
+
+  "deviceNameOrSerial": "Device name / Serial number",
+
+  "downloadCertificate": "Download certificate",
+  "uploadCertificate": "Upload certificate",
+
+  "verifyingCertificate": "Verifying certificate",
+  "waitingForCertificateUpload": "Waiting for the certificate upload",
+  "verified": "Verified",
+
+  "certificateIntegrity": "Certificate Integrity",
+  "databaseMatch": "Database match",
+  "blockchainMatch": "Blockchain match"
+}

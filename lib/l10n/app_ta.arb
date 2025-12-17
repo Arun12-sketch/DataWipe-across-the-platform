@@ -1,0 +1,75 @@
+{
+
+  "bharatWipe": "பாரத் வைப்பு",
+
+  "welcomeBack": "மீண்டும் வருக!",
+  "emailPhone": "மின்னஞ்சல் / தொலைபேசி",
+  "enterEmailOrPhone": "உங்கள் மின்னஞ்சல் அல்லது தொலைபேசி எண்ணை உள்ளிடவும்",
+
+  "password": "கடவுச்சொல்",
+  "enterPassword": "உங்கள் கடவுச்சொல்லை உள்ளிடவும்",
+
+  "forgotPassword": "கடவுச்சொல்லை மறந்துவிட்டீர்களா?",
+  "login": "உள்நுழைய",
+
+  "dontHaveAccount": "உங்களிடம் கணக்கு இல்லையா?",
+  "signup": "பதிவு செய்யவும்",
+
+  "createYourAccount": "உங்கள் கணக்கை உருவாக்கவும்",
+
+  "fullName": "முழுப் பெயர்",
+  "enterYourName": "உங்கள் பெயரை உள்ளிடவும்",
+
+  "email": "மின்னஞ்சல்",
+  "enterEmail": "மின்னஞ்சலை உள்ளிடவும்",
+
+  "phoneNumber": "தொலைபேசி எண்",
+  "enterPhoneNumber": "தொலைபேசி எண்ணை உள்ளிடவும்",
+
+  "passwordLabel": "கடவுச்சொல்",
+  "createPassword": "கடவுச்சொல்லை உருவாக்கவும்",
+  "confirmPassword": "கடவுச்சொல்லை உறுதிப்படுத்தவும்",
+
+  "register": "பதிவு",
+
+  "verifyYourAccount": "உங்கள் கணக்கை சரிபார்க்கவும்",
+  "enterOtpSentTo": "உங்களுக்கு அனுப்பப்பட்ட 6 இலக்க OTP-ஐ உள்ளிடவும்",
+  "verifyOtp": "OTP சரிபார்க்கவும்",
+  "resendCode": "குறியீட்டை மீண்டும் அனுப்பவும்",
+
+  "waitingForFingerprint": "விரல்முத்திரைக்காக காத்திருக்கிறது",
+
+  "totalDevicesWiped": "இறுவட்டு நீக்கம் செய்யப்பட்ட மொத்த சாதனங்கள்",
+  "certificateGenerated": "சான்றிதழ் உருவாக்கப்பட்டது",
+  "verifiedCertificate": "சரிபார்க்கப்பட்ட சான்றிதழ்",
+
+  "recentWipeStatus": "அண்மையில் நீக்கப்பட்ட நிலை",
+  "wipeSuccessful": "நீக்கம் வெற்றிகரமாக முடிந்தது",
+
+  "deviceName": "சாதனத்தின் பெயர்",
+
+  "selectAlgorithm": "அல்கோரிதத்தைத் தேர்ந்தெடுக்கவும்",
+
+  "tapToSelectFolder": "கோப்புறையைத் தேர்வுசெய்ய தட்டவும் (HDD/SSD/USB/Mobile)",
+
+  "selectDisk": "டிஸ்க்கைத் தேர்ந்தெடுக்கவும்",
+
+  "pendrive": "பென்டிரைவு",
+  "memoryCard": "மெமரி கார்ட்",
+  "externalHDD": "வெளிப்புற HDD",
+
+  "start": "தொடங்கு",
+
+  "deviceNameOrSerial": "சாதனப் பெயர் / தொடர் எண்",
+
+  "downloadCertificate": "சான்றிதழை பதிவிறக்கவும்",
+  "uploadCertificate": "சான்றிதழை பதிவேற்றவும்",
+
+  "verifyingCertificate": "சான்றிதழ் சரிபார்க்கப்படுகிறது",
+  "waitingForCertificateUpload": "சான்றிதழ் பதிவேற்றத்திற்காக காத்திருக்கிறது",
+  "verified": "சரிபார்க்கப்பட்டது",
+
+  "certificateIntegrity": "சான்றிதழ் ஒருமைப்பாடு",
+  "databaseMatch": "தரவுத்தளத்தில் பொருந்தியது",
+  "blockchainMatch": "ப்ளாக்செயினில் பொருந்தியது"
+}
